@@ -1,7 +1,7 @@
 # Nova Joestar
 
 Assistant IA personnel avec une personnalité fixe, une mémoire et des émotions.
-Projet tutoré UA332G, Licence pro ACSID, Cnam (Raja et Paul).
+Projet tutoré UA332G, Licence pro ACSID, Cnam (Raja et Paul)
 
 ## Démarrer
 1. `cp .env.example .env` puis remplir les valeurs
