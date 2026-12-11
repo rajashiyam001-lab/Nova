@@ -1,0 +1,4 @@
+modele_local: mistral
+seuils:
+  confiance_detection: 0.6
+  importance_emotionnelle: 0.7

@@ -1,0 +1,14 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: nova-db
+    environment:
+      POSTGRES_USER: nova
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_moi}
+      POSTGRES_DB: nova
+    ports:
+      - "5432:5432"
+    volumes:
+      - nova-data:/var/lib/postgresql/data
+volumes:
+  nova-data:
